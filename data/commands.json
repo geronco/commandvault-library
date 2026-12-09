@@ -2946,12 +2946,12 @@
       "install": null,
       "body": "---\ndescription: Investigate and write a step-by-step plan before coding\nargument-hint: <what you want to build or fix>\n---\n\nTask: $ARGUMENTS\n\nDo not edit any files yet.\n1. Read the relevant code. List the files and functions involved.\n2. Explain how it works today in 3–5 sentences.\n3. Write a numbered plan (max 7 steps). Each step: what changes, in which file, and how you'll verify it.\n4. List risks, open questions and anything you'd need from me.\nWait for my \"go\" before starting step 1. Project notes: {{project_notes}}",
       "score": 0,
-      "uses": 5,
+      "uses": 6,
       "author": "client",
       "url": "https://commandvault.ai/commands/claude-code-slash-command-plan-3082aeed",
       "raw_url": "https://commandvault.ai/commands/claude-code-slash-command-plan-3082aeed/raw",
       "created_at": "2026-10-06T15:46:34.816808+00:00",
-      "updated_at": "2026-11-16T14:27:25.629691+00:00"
+      "updated_at": "2026-12-07T15:04:49.0218+00:00"
     },
     {
       "slug": "claude-md-template-for-a-python-fastapi-service-6a36a740",
@@ -4589,12 +4589,12 @@
       },
       "body": "Walks Claude through writing a new skill or improving an existing one, from interviewing you about the task to drafting SKILL.md and supporting files. It can run test prompts with and without the skill, grade the results, show them in an included eval viewer, and benchmark variance across runs. It also optimizes the description field so the skill triggers at the right times. Bundles agent prompts, scripts and an HTML review viewer; some advanced steps need subagent support.\n\n**Try asking:**\n- \"Help me turn our release checklist into a skill\"\n- \"My invoice skill isn't triggering when it should, can you fix the description?\"\n- \"Run evals comparing the old and new version of my skill\"\n\n**Source:** [anthropics/skills](https://github.com/anthropics/skills/tree/HEAD/skills/skill-creator) · Apache-2.0 · by Anthropic",
       "score": 0,
-      "uses": 2,
+      "uses": 3,
       "author": "client",
       "url": "https://commandvault.ai/commands/skill-creator-anthropic-4085d6b7",
       "raw_url": "https://commandvault.ai/commands/skill-creator-anthropic-4085d6b7/raw",
       "created_at": "2026-10-09T21:37:35.954546+00:00",
-      "updated_at": "2026-11-08T23:42:58.423091+00:00"
+      "updated_at": "2026-12-07T15:04:46.081654+00:00"
     },
     {
       "slug": "mcp-server-builder-anthropic-ab90b905",
@@ -4630,12 +4630,12 @@
       },
       "body": "A step-by-step guide for creating Model Context Protocol servers so agents can call an outside service through clean, well-named tools. It covers researching the target API, designing tools for agents rather than humans, implementing with FastMCP (Python) or the MCP TypeScript SDK, and testing with the MCP Inspector. Reference docs for each SDK and best-practice notes are bundled, along with an evaluation workflow that writes realistic test questions for the finished server.\n\n**Try asking:**\n- \"Build an MCP server for our internal ticketing REST API in TypeScript\"\n- \"Wrap the Airtable API as an MCP server with FastMCP\"\n- \"Review my MCP server's tool names and descriptions\"\n\n**Source:** [anthropics/skills](https://github.com/anthropics/skills/tree/HEAD/skills/mcp-builder) · Apache-2.0 · by Anthropic",
       "score": 0,
-      "uses": 2,
+      "uses": 3,
       "author": "client",
       "url": "https://commandvault.ai/commands/mcp-server-builder-anthropic-ab90b905",
       "raw_url": "https://commandvault.ai/commands/mcp-server-builder-anthropic-ab90b905/raw",
       "created_at": "2026-10-09T22:14:35.954546+00:00",
-      "updated_at": "2026-11-08T23:43:10.885803+00:00"
+      "updated_at": "2026-12-07T15:04:47.482219+00:00"
     },
     {
       "slug": "frontend-design-anthropic-58f8cf7a",
@@ -4916,12 +4916,12 @@
       },
       "body": "Makes Claude stop and clarify before creative or feature work. It asks one question at a time to learn the goal and constraints, plays its understanding back to you, sizes the work, and writes up a short design you agree on before implementation starts. An optional visual companion can show mockups in the browser while you talk. Part of the Superpowers workflow, where it hands off to the planning skill.\n\n**Try asking:**\n- \"I want to add team workspaces to my app\"\n- \"Let's think through a referral program before we build it\"\n- \"Help me plan a redesign of the settings page\"\n\n**Source:** [obra/superpowers](https://github.com/obra/superpowers/tree/HEAD/skills/brainstorming) · MIT · by Jesse Vincent (obra)",
       "score": 0,
-      "uses": 4,
+      "uses": 5,
       "author": "client",
       "url": "https://commandvault.ai/commands/brainstorming-before-building-superpowers-84194470",
       "raw_url": "https://commandvault.ai/commands/brainstorming-before-building-superpowers-84194470/raw",
       "created_at": "2026-10-10T02:33:35.954546+00:00",
-      "updated_at": "2026-11-16T14:27:28.540567+00:00"
+      "updated_at": "2026-12-07T15:04:47.028448+00:00"
     },
     {
       "slug": "writing-implementation-plans-superpowers-3a8e80fa",
@@ -6673,12 +6673,12 @@
       },
       "body": "Triggers on requests to write or improve website copy: headlines, hero sections, value propositions, CTAs and full page structures. Claude first gathers context about the product and audience, then applies copywriting principles, page-specific frameworks and a list of 'AI tells' to avoid. Reference files and eval cases are included.\n\n**Try asking:**\n- \"Rewrite our homepage hero, it sounds like AI slop\"\n- \"Write copy for our pricing page\"\n- \"Give me 10 headline options for this landing page\"\n\n**Source:** [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills/tree/HEAD/skills/copywriting) · MIT · by Corey Haines",
       "score": 0,
-      "uses": 2,
+      "uses": 3,
       "author": "client",
       "url": "https://commandvault.ai/commands/marketing-copywriting-marketing-skills-78c35e89",
       "raw_url": "https://commandvault.ai/commands/marketing-copywriting-marketing-skills-78c35e89/raw",
       "created_at": "2026-10-10T23:31:35.954546+00:00",
-      "updated_at": "2026-11-08T23:43:00.87262+00:00"
+      "updated_at": "2026-12-07T15:04:46.545794+00:00"
     },
     {
       "slug": "seo-audit-marketing-skills-856aa15d",
@@ -6991,12 +6991,12 @@
       },
       "body": "Read-only and public. Cloudflare also runs servers for Workers bindings, observability and more (they sign in with OAuth); see the repository for the full list.",
       "score": 0,
-      "uses": 4,
+      "uses": 5,
       "author": "client",
       "url": "https://commandvault.ai/commands/cloudflare-docs-mcp-server-869e8d34",
       "raw_url": "https://commandvault.ai/commands/cloudflare-docs-mcp-server-869e8d34/raw",
       "created_at": "2026-10-11T03:20:20.313707+00:00",
-      "updated_at": "2026-11-16T14:27:28.165806+00:00"
+      "updated_at": "2026-12-07T15:04:47.963516+00:00"
     },
     {
       "slug": "claude-code-hook-development-anthropic-0dac2d77",
@@ -8667,12 +8667,12 @@
       },
       "body": "Docker's MCP Gateway is a Docker CLI plugin that runs MCP servers from the Docker MCP Catalog in isolated containers and exposes them to your client through a single entry point. You enable servers and store their secrets with 'docker mcp' commands, and can group them into profiles. Containers limit what each server can touch on your machine. It ships with Docker Desktop's MCP Toolkit. Good for managing many servers without installing each one's runtime.\n\n**Try asking:**\n- \"Enable the GitHub and Postgres servers from the Docker catalog and connect them to this client.\"\n- \"List the MCP servers available through my gateway.\"\n- \"Start the gateway with my 'dev-tools' profile.\"\n\n**Sign-in:** none needed.",
       "score": 0,
-      "uses": 0,
+      "uses": 1,
       "author": "client",
       "url": "https://commandvault.ai/commands/docker-mcp-gateway-official-eb0eef1d",
       "raw_url": "https://commandvault.ai/commands/docker-mcp-gateway-official-eb0eef1d/raw",
       "created_at": "2026-10-11T21:06:35.954546+00:00",
-      "updated_at": "2026-10-17T14:42:39.104528+00:00"
+      "updated_at": "2026-12-07T15:04:48.657942+00:00"
     },
     {
       "slug": "skill-pull-request-description-de4b6929",
@@ -9278,12 +9278,12 @@
       },
       "body": "---\nname: supabase-rls-review\ndescription: Review Supabase row-level security. Use when the user adds or changes tables, policies, views or database functions in a Supabase project, or asks for a security check.\n---\n\n# Supabase RLS review\n\nFor each table in the change (or every table in `public` when asked for a full review):\n\n1. **RLS enabled?** `alter table … enable row level security` must be in the same migration that creates the table.\n2. **Policies match intent.** Select/insert/update/delete each considered. `using` limits rows you can see; `with check` limits rows you can write. Updates usually need both.\n3. **Ownership via auth.uid()**, written as `(select auth.uid())` for performance. Never trust a user_id sent by the client.\n4. **No `using (true)` on private data.** Public read is fine for public content only.\n5. **Views:** use `security_invoker = true` so RLS applies.\n6. **Functions:** `security definer` functions must set `search_path = ''`, check the caller themselves, and have execute revoked from `anon`/`authenticated` unless intended.\n7. **Service role key** only on the server, never in client bundles or logs.\n\nReport findings as: table → problem → exact SQL fix. Run the Supabase security advisors if available.",
       "score": 0,
-      "uses": 0,
+      "uses": 1,
       "author": "client",
       "url": "https://commandvault.ai/commands/skill-supabase-rls-review-13b2186c",
       "raw_url": "https://commandvault.ai/commands/skill-supabase-rls-review-13b2186c/raw",
       "created_at": "2026-10-12T03:20:20.313707+00:00",
-      "updated_at": "2026-10-17T14:41:57.209405+00:00"
+      "updated_at": "2026-12-07T15:04:48.322523+00:00"
     },
     {
       "slug": "postman-mcp-server-official-remote-5003676f",
