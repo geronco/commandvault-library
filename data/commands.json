@@ -38,12 +38,12 @@
       "install": null,
       "body": "Make every navigation in my app start at the top of the new page.\n\nStack: {{stack}}\nExceptions that must keep or restore scroll position: {{goal}}\n\nRequirements:\n1. On each route change, scroll to (0, 0) before or as the new page paints, so there's no visible jump.\n2. Respect the exceptions above. Browser back/forward should restore the previous position unless I said otherwise, and links to #anchors should scroll to the anchor.\n3. Handle scrollable containers too, not just window, if the layout scrolls inside a main element.\n4. Move keyboard focus to the new page's main heading so screen-reader users know the page changed.\n5. Use the framework's built-in mechanism if it has one before writing custom code, and explain why.\n\nTell me how to test it: three navigation scenarios to click through and what should happen in each.",
       "score": 0,
-      "uses": 27,
+      "uses": 28,
       "author": "client",
       "url": "https://commandvault.ai/commands/scroll-to-top-on-every-navigation-e66fb364",
       "raw_url": "https://commandvault.ai/commands/scroll-to-top-on-every-navigation-e66fb364/raw",
       "created_at": "2025-07-01T19:56:16.163751+00:00",
-      "updated_at": "2026-12-19T08:06:54.653681+00:00"
+      "updated_at": "2026-12-20T04:24:19.736834+00:00"
     },
     {
       "slug": "universal-dark-mode-toggle-80b6fd46",
